@@ -18,7 +18,7 @@
 
 🌐 Ask me about **Web Development** — I have opinions, some of them are even correct
 
-📬 Reach me at **navadhikari893 [at] gmail [dot] com** — I do reply, eventually
+📬 Reach me at **navadhikari893@gmail.com** — I do reply, eventually
 
 </td>
 <td valign="middle" align="center" width="40%">
