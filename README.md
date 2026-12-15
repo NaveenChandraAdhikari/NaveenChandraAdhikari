@@ -74,6 +74,29 @@
 </div>
 
 ###
+<h2 align="left">AI Stack</h2>
+
+<div align="left">
+  <img src="https://cdn.simpleicons.org/langchain" height="40" alt="langchain" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/huggingface" height="40" alt="hugging face" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/ollama/888888" height="40" alt="ollama" />
+</div>
+
+<div align="left">
+  <img src="https://img.shields.io/badge/LangChain4j-555555?style=for-the-badge" alt="LangChain4j" />
+  <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge" alt="Vercel AI SDK" />
+  <img src="https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge" alt="AWS Bedrock" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" alt="pgvector" />
+  <img src="https://img.shields.io/badge/RAG-555555?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge" alt="MCP" />
+</div>
+
+###
+###
+
+###
 
 <h2 align="left">Tools & Environment</h2>
 
